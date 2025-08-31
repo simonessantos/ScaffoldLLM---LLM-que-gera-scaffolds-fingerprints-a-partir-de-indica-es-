@@ -1,0 +1,1 @@
+# ScaffoldLLM---LLM-que-gera-scaffolds-fingerprints-a-partir-de-indica-es-
